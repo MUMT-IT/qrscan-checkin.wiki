@@ -13,7 +13,7 @@ pyinstaller --add-data="templates;templates" --add-data="static;static" -F --hid
 Name the file as hook-flask_admin.py, for example.
 
 ```Python
-from Pyinstaller.utils.hooks import collect_data_files
+from PyInstaller.utils.hooks import collect_data_files
 datas = collect_data_files('flask_admin')
 ```
 
